@@ -5,7 +5,7 @@ Paste any job listing URL → get a tailored cover letter, 8 interview Q&As, key
 
 **Powered by:**
 - 🔗 [Anakin Wire](https://anakin.io/holocron) — scrapes job pages (no blocks, clean JSON)
-- 🤖 GPT-4o mini — generates personalized content
+- 🤖 Smart AI generation — powered by Anakin Wire
 
 ---
 
